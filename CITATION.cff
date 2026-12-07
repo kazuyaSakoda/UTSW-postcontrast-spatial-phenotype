@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the associated manuscript and archived release.
+title: UTSW postcontrast upper-tail spatial phenotype analysis
+type: software
+authors:
+  - family-names: Sakoda
+    given-names: Kazuya
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT

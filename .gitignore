@@ -1,0 +1,23 @@
+# Private identifier mappings
+id_mapping_private.csv
+**/id_mapping_private.csv
+*id_mapping*
+
+# Local configurations
+config_local.m
+**/config_local.m
+
+# MATLAB temporary files
+*.asv
+*.autosave
+slprj/
+codegen/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Local analysis outputs
+PublicDerivedData/
+outputs/
+temp/

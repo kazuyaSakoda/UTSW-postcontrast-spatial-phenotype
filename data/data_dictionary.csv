@@ -1,0 +1,106 @@
+﻿File,Variable,DataType,Definition,Unit,AnalysisRole,Source
+subject_level_primary_features.csv,StudyID,cell,Release-specific pseudonymous study identifier; not the source-dataset identifier.,Not applicable,Identifier,Generated during public export
+subject_level_primary_features.csv,OutcomeCodeleted,logical,Binary 1p/19q codeletion outcome: 1 indicates codeleted and 0 indicates non-codeleted.,Not applicable,Outcome,Source molecular metadata
+subject_level_primary_features.csv,Grade3,double,Binary pathological-grade indicator: 1 indicates grade 3 and 0 indicates grade 2.,Not applicable,Clinical covariate,Source clinical metadata
+subject_level_primary_features.csv,WTVolumeML,double,Whole-tumor mask volume.,mL,Imaging covariate,Final whole-tumor mask
+subject_level_primary_features.csv,Core3mmT1CEP90,double,Patient-specific 90th percentile of NAWM-normalized postcontrast T1-weighted signal within Core3mm.,Unitless normalized signal,Primary imaging feature,Postcontrast T1-weighted image and Core3mm mask
+subject_level_primary_features.csv,P90DeepCoreFraction,double,Proportion of Core3mm postcontrast P90 upper-tail voxels located more than 5 mm inward from the WT boundary.,Proportion,Primary spatial feature,P90 upper-tail mask and WT distance map
+subject_level_primary_features.csv,Age,double,Age at imaging.,Years,Clinical covariate,Source clinical metadata
+subject_level_primary_features.csv,ManualSegmentation,double,Indicator that the source segmentation was manually refined.,Not applicable,Segmentation sensitivity covariate,Source dataset metadata
+subject_level_primary_features.csv,ScannerManufacturer,cell,Scanner manufacturer category.,Not applicable,Acquisition sensitivity covariate,Source acquisition metadata
+subject_level_primary_features.csv,FieldStrength,double,Nominal magnetic field strength.,Tesla,Acquisition sensitivity covariate,Source acquisition metadata
+subject_level_primary_features.csv,WTSphericity,double,Whole-tumor sphericity.,Unitless,Tumor-shape sensitivity feature,Final whole-tumor mask
+subject_level_primary_features.csv,WTElongation,double,Whole-tumor elongation calculated from eigenvalues of the voxel-coordinate covariance matrix.,Unitless,Tumor-shape sensitivity feature,Final whole-tumor mask
+subject_level_primary_features.csv,WTBoundingBoxOccupancy,double,Whole-tumor voxel count divided by the voxel count of its axis-aligned bounding box.,Proportion,Tumor-shape sensitivity feature,Final whole-tumor mask
+subject_level_primary_features.csv,C3_D5_GeometryDeepFraction,double,Proportion of all Core3mm voxels located more than 5 mm inward from the WT boundary.,Proportion,Geometry reference,Whole-tumor distance map
+subject_level_primary_features.csv,C3_D5_GeometryNormalizedDifference,double,P90 deep-core fraction minus the geometric deep fraction; a higher or less negative value indicates greater relative deep localization after accounting for the amount of geometrically available deep tissue.,Difference in proportions,Geometry-normalized spatial feature,Derived from P90DeepCoreFraction and C3_D5_GeometryDeepFraction
+subject_level_primary_features.csv,C3_D5_GeometryNormalizedRatio,double,P90 deep-core fraction divided by the geometric deep fraction; a higher value indicates greater relative deep localization after accounting for the amount of geometrically available deep tissue.,Ratio,Geometry-normalized spatial feature,Derived from P90DeepCoreFraction and C3_D5_GeometryDeepFraction
+subject_level_primary_features.csv,Core3T1P90,double,Patient-specific 90th percentile of NAWM-normalized precontrast T1-weighted signal within Core3mm.,Unitless normalized signal,Precontrast sensitivity feature,Precontrast T1-weighted image and Core3mm mask
+histogram_features_long.csv,StudyID,cell,Release-specific pseudonymous study identifier; not the source-dataset identifier.,Not applicable,Identifier,Generated during public export
+histogram_features_long.csv,Region,cell,Analysis region: whole tumor or nested distance-eroded whole-tumor region.,Not applicable,Histogram table index,Analysis design
+histogram_features_long.csv,Modality,cell,Source or derived image definition.,Not applicable,Histogram table index,Analysis design
+histogram_features_long.csv,VoxelCount,double,Patient-level first-order histogram quantity VoxelCount.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,CoDeleted,logical,Patient-level first-order histogram quantity CoDeleted.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,TumorGrade,double,Patient-level first-order histogram quantity TumorGrade.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,WTVolumeML,double,Whole-tumor mask volume.,mL,Imaging covariate,Final whole-tumor mask
+histogram_features_long.csv,Mean,double,Patient-level first-order histogram quantity Mean.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,SD,double,Patient-level first-order histogram quantity SD.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,CV,double,Patient-level first-order histogram quantity CV.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,Minimum,double,Patient-level first-order histogram quantity Minimum.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,P05,double,Patient-level first-order histogram quantity P05.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,P10,double,Patient-level first-order histogram quantity P10.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,P25,double,Patient-level first-order histogram quantity P25.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,Median,double,Patient-level first-order histogram quantity Median.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,P75,double,Patient-level first-order histogram quantity P75.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,P90,double,Patient-level first-order histogram quantity P90.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,P95,double,Patient-level first-order histogram quantity P95.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,Maximum,double,Patient-level first-order histogram quantity Maximum.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,IQR,double,Patient-level first-order histogram quantity IQR.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,Range90,double,Patient-level first-order histogram quantity Range90.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,Skewness,double,Patient-level first-order histogram quantity Skewness.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,KurtosisExcess,double,Patient-level first-order histogram quantity KurtosisExcess.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,MedianAbsoluteDeviation,double,Patient-level first-order histogram quantity MedianAbsoluteDeviation.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,Energy,double,Patient-level first-order histogram quantity Energy.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+histogram_features_long.csv,Entropy,double,Patient-level first-order histogram quantity Entropy.,Feature-specific,Histogram candidate,Normalized images and analysis masks
+spatial_features.csv,StudyID,cell,Release-specific pseudonymous study identifier; not the source-dataset identifier.,Not applicable,Identifier,Generated during public export
+spatial_features.csv,Grade,double,Patient-level upper-tail spatial quantity Grade.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,Codel,cell,Patient-level upper-tail spatial quantity Codel.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,Outcome,logical,Binary 1p/19q codeletion outcome: 1 indicates codeleted and 0 indicates non-codeleted.,Not applicable,Outcome,Source molecular metadata
+spatial_features.csv,WTVolumeML,double,Whole-tumor mask volume.,mL,Imaging covariate,Final whole-tumor mask
+spatial_features.csv,Core3mmVoxelCount,double,Patient-level upper-tail spatial quantity Core3mmVoxelCount.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,Core3mmVolumeML,double,Patient-level upper-tail spatial quantity Core3mmVolumeML.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,Core3mmT1CEP90,double,Patient-specific 90th percentile of NAWM-normalized postcontrast T1-weighted signal within Core3mm.,Unitless normalized signal,Primary imaging feature,Postcontrast T1-weighted image and Core3mm mask
+spatial_features.csv,Core3mmT1CEP95,double,Patient-level upper-tail spatial quantity Core3mmT1CEP95.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90VoxelCount,double,Patient-level upper-tail spatial quantity P90VoxelCount.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90VolumeML,double,Patient-level upper-tail spatial quantity P90VolumeML.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90FractionCore3mm,double,Patient-level upper-tail spatial quantity P90FractionCore3mm.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90FractionWT,double,Patient-level upper-tail spatial quantity P90FractionWT.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90ComponentCount,double,Patient-level upper-tail spatial quantity P90ComponentCount.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90LargestComponentFraction,double,Patient-level upper-tail spatial quantity P90LargestComponentFraction.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90SecondLargestComponentFraction,double,Patient-level upper-tail spatial quantity P90SecondLargestComponentFraction.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90MedianBoundaryDistanceMM,double,Patient-level upper-tail spatial quantity P90MedianBoundaryDistanceMM.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90P90BoundaryDistanceMM,double,Patient-level upper-tail spatial quantity P90P90BoundaryDistanceMM.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90MeanDistanceToCoreCentroidMM,double,Patient-level upper-tail spatial quantity P90MeanDistanceToCoreCentroidMM.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90SpatialDispersionMM,double,Patient-level upper-tail spatial quantity P90SpatialDispersionMM.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90BoundingBoxOccupancy,double,Patient-level upper-tail spatial quantity P90BoundingBoxOccupancy.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90Core2OverlapFraction,double,Patient-level upper-tail spatial quantity P90Core2OverlapFraction.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P90DeepCoreFraction,double,Proportion of Core3mm postcontrast P90 upper-tail voxels located more than 5 mm inward from the WT boundary.,Proportion,Primary spatial feature,P90 upper-tail mask and WT distance map
+spatial_features.csv,P90InterfaceFraction,double,Patient-level upper-tail spatial quantity P90InterfaceFraction.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95VoxelCount,double,Patient-level upper-tail spatial quantity P95VoxelCount.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95VolumeML,double,Patient-level upper-tail spatial quantity P95VolumeML.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95FractionCore3mm,double,Patient-level upper-tail spatial quantity P95FractionCore3mm.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95FractionWT,double,Patient-level upper-tail spatial quantity P95FractionWT.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95ComponentCount,double,Patient-level upper-tail spatial quantity P95ComponentCount.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95LargestComponentFraction,double,Patient-level upper-tail spatial quantity P95LargestComponentFraction.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95SecondLargestComponentFraction,double,Patient-level upper-tail spatial quantity P95SecondLargestComponentFraction.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95MedianBoundaryDistanceMM,double,Patient-level upper-tail spatial quantity P95MedianBoundaryDistanceMM.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95P90BoundaryDistanceMM,double,Patient-level upper-tail spatial quantity P95P90BoundaryDistanceMM.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95MeanDistanceToCoreCentroidMM,double,Patient-level upper-tail spatial quantity P95MeanDistanceToCoreCentroidMM.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95SpatialDispersionMM,double,Patient-level upper-tail spatial quantity P95SpatialDispersionMM.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95BoundingBoxOccupancy,double,Patient-level upper-tail spatial quantity P95BoundingBoxOccupancy.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95Core2OverlapFraction,double,Patient-level upper-tail spatial quantity P95Core2OverlapFraction.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95DeepCoreFraction,double,Patient-level upper-tail spatial quantity P95DeepCoreFraction.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95InterfaceFraction,double,Patient-level upper-tail spatial quantity P95InterfaceFraction.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+spatial_features.csv,P95WithinP90Fraction,double,Patient-level upper-tail spatial quantity P95WithinP90Fraction.,Feature-specific,Spatial feature,Upper-tail masks and distance maps
+common_fold_assignments.csv,StudyID,cell,Release-specific pseudonymous study identifier; not the source-dataset identifier.,Not applicable,Identifier,Generated during public export
+common_fold_assignments.csv,Outcome,logical,Binary 1p/19q codeletion outcome: 1 indicates codeleted and 0 indicates non-codeleted.,Not applicable,Outcome,Source molecular metadata
+common_fold_assignments.csv,Repeat01,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat02,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat03,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat04,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat05,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat06,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat07,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat08,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat09,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat10,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat11,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat12,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat13,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat14,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat15,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat16,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat17,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat18,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat19,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
+common_fold_assignments.csv,Repeat20,double,Stratified fivefold cross-validation fold assignment for the indicated repeat.,Integer 1-5,Cross-validation partition,Generated using the fixed random seed
